@@ -262,6 +262,7 @@ class OverviewPage extends StatelessWidget {
               const SizedBox(height: 4),
               Text(
                 'CampusFlow Dashboard Overview',
+
                 style: theme.textTheme.bodyMedium?.copyWith(
                   color: Colors.blueGrey,
                 ),
