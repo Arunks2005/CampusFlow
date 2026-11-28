@@ -261,7 +261,8 @@ class OverviewPage extends StatelessWidget {
               ),
               const SizedBox(height: 4),
               Text(
-                'Floor-wise Lift Queue Monitoring',
+                'CampusFlow Dashboard Overview',
+
                 style: theme.textTheme.bodyMedium?.copyWith(
                   color: Colors.blueGrey,
                 ),
