@@ -261,7 +261,7 @@ class OverviewPage extends StatelessWidget {
               ),
               const SizedBox(height: 4),
               Text(
-                'Lift movement and lobby queues',
+                'Live Lift Location and Status',
                 style: theme.textTheme.bodyMedium?.copyWith(
                   color: Colors.blueGrey,
                 ),
