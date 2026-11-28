@@ -261,7 +261,7 @@ class OverviewPage extends StatelessWidget {
               ),
               const SizedBox(height: 4),
               Text(
-                'Lift movement and lobby queues',
+                'Floor-wise Lift Queue Monitoring',
                 style: theme.textTheme.bodyMedium?.copyWith(
                   color: Colors.blueGrey,
                 ),
