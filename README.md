@@ -1,26 +1,69 @@
-# CampusFlow
+CampusFlow – Lift Monitoring System
 
-CampusFlow is a Flutter lift monitoring dashboard prototype for the six lifts in CHRIST University’s Central Block.
+Project Overview
 
-## Dashboard pages
+CampusFlow is a lift monitoring system designed for CHRIST University Central Block. The application aims to provide information about lift locations, movement directions and floor-wise waiting queues. It helps students and staff understand lift availability and waiting conditions across different floors.
 
-- **Overview:** lift count, moving lifts, total people waiting, and a quick status preview.
-- **Lifts:** current floor, Up/Down/Idle direction, and update time for each lift.
-- **Queues:** floor selector with separate Up and Down waiting counts and a total.
+Objectives
 
-The current version uses clearly marked sample data. The refresh button advances the preview values. It does not access a camera, connect to physical lift sensors, use Supabase, or include authentication yet.
+Display the current floor of each lift.
 
-## Run the app
+Identify lift movement as Up, Down or Idle.
 
-From the project folder:
+Monitor the number of people waiting outside lifts on each floor.
 
-```bash
-flutter pub get
-flutter run
-```
+Display separate waiting counts for people going Up and Down.
 
-Choose an Android emulator or connected device when Flutter asks for a target. Use the bottom navigation bar to switch between Overview, Lifts, and Queues.
+Provide a centralized dashboard for lift monitoring.
 
-## Next integration step
+Explore edge computing for faster, local data processing.
 
-When the dashboard UI is ready, connect its lift and floor queue models to Supabase Realtime. Keep sample preview data visibly separate from real sensor readings so users can tell which values are live.
+Main Features
+
+Dashboard Overview: Displays a summary of lift information and queue conditions.
+
+Lift Location Tracking: Shows the current floor, movement direction and last updated time of lifts.
+
+Floor Queue Monitoring: Displays the number of people waiting outside lifts on each floor, separated into Up and Down queues.
+
+Lift Status: Shows whether a lift is moving Up, moving Down or Idle.
+
+Technologies Used
+
+Flutter
+
+Dart
+
+Git
+
+GitHub
+
+Raspberry Pi (proposed edge computing hardware)
+
+Camera and sensors (proposed for people counting and lift tracking)
+
+Team Contributions
+
+Team Member
+
+Module
+
+Responsibilities
+
+Member 1
+
+Dashboard Overview
+
+Dashboard layout, summary and navigation
+
+Member 2
+
+Floor Queue Monitoring
+
+Floor-wise waiting counts and Up/Down queues
+
+Member 3
+
+Lift Location Tracking
+
+Current floor, lift direction and status updates
