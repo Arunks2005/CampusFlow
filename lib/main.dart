@@ -261,7 +261,7 @@ class OverviewPage extends StatelessWidget {
               ),
               const SizedBox(height: 4),
               Text(
-                'Live Lift Location and Status',
+                'Lift Floor and Direction Status',
                 style: theme.textTheme.bodyMedium?.copyWith(
                   color: Colors.blueGrey,
                 ),
