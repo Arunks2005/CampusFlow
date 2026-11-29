@@ -1,69 +1,140 @@
-CampusFlow – Lift Monitoring System
+# CampusFlow – Lift Monitoring System
 
-Project Overview
-
+## Project Overview
 CampusFlow is a lift monitoring system designed for CHRIST University Central Block. The application aims to provide information about lift locations, movement directions and floor-wise waiting queues. It helps students and staff understand lift availability and waiting conditions across different floors.
 
-Objectives
+## Objectives
+- Display the current floor of each lift.
+- Identify lift movement as Up, Down or Idle.
+- Monitor the number of people waiting outside lifts on each floor.
+- Display separate waiting counts for people going Up and Down.
+- Provide a centralized dashboard for lift monitoring.
+- Explore edge computing for faster, local data processing.
 
-Display the current floor of each lift.
+## Main Features
+1. **Dashboard Overview:** Displays a summary of lift information and queue conditions.
+2. **Lift Location Tracking:** Shows the current floor, movement direction and last updated time of lifts.
+3. **Floor Queue Monitoring:** Displays the number of people waiting outside lifts on each floor, separated into Up and Down queues.
+4. **Lift Status:** Shows whether a lift is moving Up, moving Down or Idle.
 
-Identify lift movement as Up, Down or Idle.
+## Technologies Used
+- Flutter
+- Dart
+- Git
+- GitHub
+- Raspberry Pi (proposed edge computing hardware)
+- Camera and sensors (proposed for people counting and lift tracking)
 
-Monitor the number of people waiting outside lifts on each floor.
+## Team Contributions
 
-Display separate waiting counts for people going Up and Down.
+| Team Member | Module | Responsibilities |
+|---|---|---|
+| Member 1 | Dashboard Overview | Dashboard layout, summary and navigation |
+| Member 2 | Floor Queue Monitoring | Floor-wise waiting counts and Up/Down queues |
+| Member 3 | Lift Location Tracking | Current floor, lift direction and status updates |
 
-Provide a centralized dashboard for lift monitoring.
+## Project Structure
 
-Explore edge computing for faster, local data processing.
+```text
+CampusFlow/
+│
+├── lib/
+│   └── main.dart
+│
+├── assets/
+├── test/
+├── android/
+├── windows/
+├── web/
+├── pubspec.yaml
+└── README.md
+```
 
-Main Features
+## Installation and Execution
 
-Dashboard Overview: Displays a summary of lift information and queue conditions.
+### Prerequisites
+- Flutter SDK
+- Dart SDK
+- Visual Studio Code or Android Studio
+- Git
 
-Lift Location Tracking: Shows the current floor, movement direction and last updated time of lifts.
+### Steps to Run
 
-Floor Queue Monitoring: Displays the number of people waiting outside lifts on each floor, separated into Up and Down queues.
+1. Clone the repository:
 
-Lift Status: Shows whether a lift is moving Up, moving Down or Idle.
+```bash
+git clone https://github.com/Arunks2005/CampusFlow.git
+```
 
-Technologies Used
+2. Navigate to the project folder:
 
-Flutter
+```bash
+cd CampusFlow
+```
 
-Dart
+3. Install dependencies:
 
-Git
+```bash
+flutter pub get
+```
 
-GitHub
+4. Run the application:
 
-Raspberry Pi (proposed edge computing hardware)
+```bash
+flutter run
+```
 
-Camera and sensors (proposed for people counting and lift tracking)
+## Git and GitHub Workflow
 
-Team Contributions
+The project uses Git and GitHub for collaborative development and version control.
 
-Team Member
+- A separate feature branch is maintained for each team member.
+- Changes are committed with meaningful commit messages.
+- Feature branches are pushed to GitHub.
+- Pull Requests are used to review and integrate changes.
+- Merge conflicts are identified and resolved before integration.
 
-Module
+### Branches
 
-Responsibilities
+- `main` – Main project branch.
+- `feature/CAMP-1-dashboard-overview` – Dashboard overview.
+- `feature/Camp-3-floor-queues` – Floor queue monitoring.
+- `feature/Camp-5-lift-status` – Lift location and status tracking.
 
-Member 1
+### Merge Conflict Demonstration
 
-Dashboard Overview
+A merge conflict was demonstrated by modifying the same dashboard subtitle in `lib/main.dart` across multiple feature branches.
 
-Dashboard layout, summary and navigation
+Original line:
 
-Member 2
+```dart
+'Lift movement and lobby queues',
+```
 
-Floor Queue Monitoring
+Different changes made by team members:
 
-Floor-wise waiting counts and Up/Down queues
+- Member 1: `CampusFlow Dashboard Overview`
+- Member 2: `Floor-wise Lift Queue Monitoring`
+- Member 3: `Live Lift Location and Status`
 
-Member 3
+Git identified the conflicting changes during merging. The conflict was resolved by selecting the final heading:
 
-Lift Location Tracking
+```dart
+'CampusFlow Lift Monitoring System',
+```
 
-Current floor, lift direction and status updates
+The resolved file was staged and committed to complete the merge.
+
+## Future Enhancements
+- Integrate real-time lift floor detection using sensors.
+- Implement camera-based people counting.
+- Use Raspberry Pi for edge-based processing.
+- Connect the application to a backend database.
+- Display real-time lift and queue updates.
+
+## Repository
+GitHub: https://github.com/Arunks2005/CampusFlow
+
+---
+
+**CampusFlow – Making Campus Lift Monitoring Smarter.**
